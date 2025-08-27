@@ -1,0 +1,48 @@
+Log in to the virtual environment:
+venv\Scripts\activate
+
+Train the AI:
+mlagents-learn --run-id name
+
+Set to heuristic for environment testing
+
+Models are automatically saved when using Ctrl + C in cmd or closing the testing editor with "X" (not the play button)
+
+Train with config file:
+mlagents-learn config/Princess.yaml
+
+Override previous training:
+--force
+
+Continue training from previous:
+--initialize-from=run_id
+
+Train with multiple environment.
+Build the project. Check "server build" if no visuals are needed for the viewer. It should generate an exe file.
+--env builds/Survivor --num_envs 8
+
+Full train
+mlagents-learn config/Princess.yaml --env builds/Survivor --run-id name
+
+No graphics
+--no-graphics
+
+Show statistics:
+tensorboard --logdir [folder name]
+
+You should see the reward x time graph and the length of test graph
+
+Imitation learning:
+Do this if the Agent has slow progress. Play the scene with the "recording" option checked. Do as many runs as possible to give more data to the Agent.
+Go to the config yami file, add the following:
+
+==
+reward_signals:
+	...
+	gail:
+		strength: 0.5
+		demo_path: path_to_demo_file
+behaviroal_cloning:
+	strength: 0.5
+	demo_path: path_to_demo_file
+==

@@ -1,0 +1,29 @@
+{
+    "Princess": {
+        "checkpoints": [
+            {
+                "steps": 392028,
+                "file_path": "results\\CollectEnemyMove\\Princess\\Princess-392028.onnx",
+                "reward": null,
+                "creation_time": 1730555684.7287917,
+                "auxillary_file_paths": [
+                    "results\\CollectEnemyMove\\Princess\\Princess-392028.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 392028,
+            "file_path": "results\\CollectEnemyMove\\Princess.onnx",
+            "reward": null,
+            "creation_time": 1730555684.7287917,
+            "auxillary_file_paths": [
+                "results\\CollectEnemyMove\\Princess\\Princess-392028.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "0.30.0",
+        "torch_version": "2.4.0+cpu"
+    }
+}

@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23566ea507f9faa4b80a20082c0d815c, type: 3}
+  m_Name: Orb
+  m_EditorClassIdentifier: 
+  Icon: {fileID: -2132145048, guid: 4aeb2515165c44548b9d3d190f39eac2, type: 3}
+  behavior: ProjectileWeapon
+  baseStats:
+    name: Magic Staff
+    description: Fires an orb that targets the nearest enemy automatically
+    defaultColor: {r: 0, g: 0.9843137, b: 1, a: 1}
+    projectilePrefab: {fileID: 1564521990311927122, guid: eca4730577b175649a8b155b0149bf16, type: 3}
+    auraPrefab: {fileID: 0}
+    hitEffect: {fileID: 0}
+    hitSFX: {fileID: 8300000, guid: 46e2d0047ec2ad5408313036ef45ab4d, type: 3}
+    spawnOffsets:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    lifeSpan: 5
+    damageBonus: 1
+    damageVarience: 1
+    area: 0
+    speed: 3
+    cooldown: 2
+    projectileInterval: 0.1
+    knockback: 0.1
+    number: 1
+    pierce: 1
+    rebound: 0

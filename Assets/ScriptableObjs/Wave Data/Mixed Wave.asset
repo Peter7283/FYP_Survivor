@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cb3acb228151df34386d9da12e714471, type: 3}
+  m_Name: Mixed Wave
+  m_EditorClassIdentifier: 
+  spawnedEnemyPrefab:
+  - {fileID: 5801686137320612790, guid: 4c7d2769ef0e6c24987f30acc81b6baa, type: 3}
+  - {fileID: 5801686137320612790, guid: 4c7d2769ef0e6c24987f30acc81b6baa, type: 3}
+  - {fileID: 340688275177968451, guid: 258c39584ea7b9b408c8dac1544506d9, type: 3}
+  spawnIntervals: {x: 2, y: 3}
+  spawnPerIntervals: {x: 2, y: 3}
+  spawnDuration: 60
+  StartingSpawnCount: 0
+  totalSpawns: 4294967295
+  exitConditions: 1
+  mustKillAllEnemies: 0
+  currentSpawnCount: 0

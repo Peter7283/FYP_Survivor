@@ -1,0 +1,29 @@
+{
+    "Princess": {
+        "checkpoints": [
+            {
+                "steps": 155061,
+                "file_path": "results\\CollectMoreExp2\\Princess\\Princess-155061.onnx",
+                "reward": null,
+                "creation_time": 1728451931.515057,
+                "auxillary_file_paths": [
+                    "results\\CollectMoreExp2\\Princess\\Princess-155061.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 155061,
+            "file_path": "results\\CollectMoreExp2\\Princess.onnx",
+            "reward": null,
+            "creation_time": 1728451931.515057,
+            "auxillary_file_paths": [
+                "results\\CollectMoreExp2\\Princess\\Princess-155061.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "0.30.0",
+        "torch_version": "2.4.1+cpu"
+    }
+}

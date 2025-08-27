@@ -1,0 +1,38 @@
+{
+    "Princess": {
+        "checkpoints": [
+            {
+                "steps": 499500,
+                "file_path": "results\\CollectPlayer\\Princess\\Princess-499500.onnx",
+                "reward": 10.883333206176758,
+                "creation_time": 1731074115.0886917,
+                "auxillary_file_paths": [
+                    "results\\CollectPlayer\\Princess\\Princess-499500.pt"
+                ]
+            },
+            {
+                "steps": 511500,
+                "file_path": "results\\CollectPlayer\\Princess\\Princess-511500.onnx",
+                "reward": 10.372424212369053,
+                "creation_time": 1731074115.5373654,
+                "auxillary_file_paths": [
+                    "results\\CollectPlayer\\Princess\\Princess-511500.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 511500,
+            "file_path": "results\\CollectPlayer\\Princess.onnx",
+            "reward": 10.372424212369053,
+            "creation_time": 1731074115.5373654,
+            "auxillary_file_paths": [
+                "results\\CollectPlayer\\Princess\\Princess-511500.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "0.30.0",
+        "torch_version": "2.5.1+cpu"
+    }
+}

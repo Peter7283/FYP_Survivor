@@ -1,0 +1,20 @@
+1st pass: 1 exp orb will spawn at random position
+CollectExp1: 10k Max step, +5 exp, -1 wall, 5k time bonus
+CollectExp2: 5k Max step, +3 exp, -1 wall, 2.5k time bonus
+CollectExp3: 2.5k Max step, +1 exp, -1 wall, 1k time bonus
+
+2nd pass: Initialize from CollectExp3. 4 exp orb will spawn at random positions
+CollectMoreExp1: 5k Max step, 2.5k time bonus
+CollectMoreExp2: 2.5k Max step, 1k time bonus
+CollectMoreExp3: Normalized observation
+
+2 static enemies
+CollectEnemyStatic: 2.5k Max step, -1 Enemy, -2.5k penalty
+1 moving enemy, 2 hearts for healing
+CollectEnemyMove: -1 Enemy, -2 no hp, +0.5-1.5 hearts
+1 treasure
+CollectTreasure: +5 treasure w/observation
+1 player
+CollectPlayer: 2k Max step, 2k time bonus near player
+
+CollectExpRandom1: Failed runs using old movesets

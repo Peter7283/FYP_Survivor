@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23566ea507f9faa4b80a20082c0d815c, type: 3}
+  m_Name: Sword
+  m_EditorClassIdentifier: 
+  Icon: {fileID: 1640522782, guid: 4aeb2515165c44548b9d3d190f39eac2, type: 3}
+  behavior: ProjectileWeapon
+  baseStats:
+    name: Sword Thrower
+    description: Fire a sword in a striaghtline dealing piercing damage to enemies
+    defaultColor: {r: 0, g: 0.9843137, b: 1, a: 1}
+    projectilePrefab: {fileID: 427465342644766011, guid: eeabd49d173ae6d4a88d7b76e366ae36, type: 3}
+    auraPrefab: {fileID: 0}
+    hitEffect: {fileID: 0}
+    hitSFX: {fileID: 8300000, guid: 46e2d0047ec2ad5408313036ef45ab4d, type: 3}
+    spawnOffsets:
+      serializedVersion: 2
+      x: -0.25
+      y: -0.25
+      width: 0.5
+      height: 0.5
+    lifeSpan: 5
+    damageBonus: 2
+    damageVarience: 2
+    area: 0
+    speed: 8
+    cooldown: 1.5
+    projectileInterval: 0
+    knockback: 0.4
+    number: 1
+    pierce: 1
+    rebound: 0
